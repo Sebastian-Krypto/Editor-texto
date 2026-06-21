@@ -1,0 +1,3 @@
+ESCRIBIR Estructuras de datos
+BORRAR 5
+MOSTRAR

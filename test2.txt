@@ -1,0 +1,4 @@
+ESCRIBIR Hola mundo
+BUSCAR mundo
+REEMPLAZAR mundo Internet
+MOSTRAR
